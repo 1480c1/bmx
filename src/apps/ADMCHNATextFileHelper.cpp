@@ -33,6 +33,7 @@
 
 #include <string.h>
 #include <stdio.h>
+#include <cerrno>
 
 #include <bmx/apps/ADMCHNATextFileHelper.h>
 #include <bmx/apps/PropertyFileParser.h>
